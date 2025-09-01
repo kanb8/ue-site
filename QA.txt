@@ -1,0 +1,158 @@
+
+Company & Offering
+
+- Name, elevator pitch, and core products/services.
+Underexpose Cinema, We’re a creative production company that tells powerful stories through film. From high-impact adverts and visually striking music videos to model photoshoots, we cover the full spectrum of media production. But what truly sets us apart is our focus on documentaries — capturing real voices, untold stories, and authentic moments that resonate with audiences. Whether it’s commercial, artistic, or deeply human, we create visuals that don’t just look good — they leave a lasting impact.
+
+- Unique value proposition and key differentiators.
+We deliver high-quality productions on schedule, respecting our clients’ time and deadlines without compromising creativity
+
+- Operating regions and target markets.
+Nepal, 1. Corporate & Business Sector
+
+Brands & Companies (FMCG, telecom, real estate, startups, e-commerce) → adverts, brand films, corporate documentaries.
+
+Tourism & Hospitality (hotels, resorts, airlines, adventure companies) → promotional ads, destination documentaries.
+
+NGOs/INGOs (UNDP, WWF, Save the Children, etc.) → documentaries and impact stories on social issues, campaigns.
+
+2. Creative & Entertainment Industry
+
+Musicians & Bands → music videos with strong storytelling/visual identity.
+
+Film Industry → behind-the-scenes documentaries, promo content.
+
+Fashion & Modeling Agencies → portfolio shoots, campaign videos, brand photography.
+
+3. Government & Institutions
+
+Tourism Board & Municipalities → promotional documentaries on heritage, culture, and tourism.
+
+Educational Institutions & Universities → documentary-style features, graduation or branding films.
+
+Development Projects (local governments, donor-funded initiatives) → progress documentaries, public communication videos.
+
+4. Individuals & Communities
+
+Entrepreneurs & Influencers → personal brand videos, storytelling content.
+
+Weddings & Special Events (premium market) → documentary-style event coverage (a niche you could dominate).
+
+Cultural & Community Groups → heritage documentation, awareness campaigns.
+
+Goals & KPIs
+
+- Primary website goals (leads, sales, hiring, education, support).
+informationa and portfolio presentation to send to people quickly
+- Desired conversions (form fills, demo requests, purchases, signups).
+Not specific, we just want to have a easy and quick display of our to potential clients
+- Key KPIs and targets (traffic, conversion rate, time to first contact).
+Not any
+
+Audience
+
+- Main personas (roles, needs, pains, decision criteria).
+Media Managers, Band Managers, Branding Executives
+- Geography, languages, and cultural considerations.
+We're based in Nepal but keep the website in English to no cultural considerations
+- Device mix (mobile-first, desktop-heavy) and accessibility needs.
+mobile first no accessibliity needs
+- Customer journey stages to support (awareness → decision → post‑sale).
+awareness mostly
+
+Brand & Content
+
+- Brand guidelines, logo, colors, typography, voice/tone.
+Here's is the logo link: /Users/shashwatpoudel/Documents/underexpose/underexpose-website/logo.png
+Black and White mostly and blocked feel, voice / tone to be informative
+- Visual assets (photos, illustrations, video) and rights.
+Keep place holders for now. Reference this for https://sites.google.com/view/uecinema/home content
+- Content gaps that need creation (who will write, review cadence).
+I will
+
+Information Architecture
+
+- Must-have pages (Home, About, Services, Pricing, Careers, Blog, Contact).
+Single pager. I don't need Pricing, Blog)
+Should have Case Studies, Our Clients, as Headers
+- Navigation priorities and sitemap preferences.
+Single Pager
+- Regional or product-specific landing pages.
+Not needed
+
+Features & Functionality
+
+- Forms (contact, quote, demo, support) and routing/notifications.
+simple contact button that redirects to google forms (Add a temp link for now).
+- Blog/resources, search, tagging, categories.
+Nothing needed
+- Ecommerce or payments (what, how, currency, tax).
+Not needed.
+- Booking/scheduling, portals/logins, calculators, live chat/chatbot.
+Not needed
+- Newsletter signup, events/webinars, maps/locations, multilingual.
+Not needed
+
+Integrations
+
+- CRM/marketing (e.g., HubSpot, Salesforce, Marketo).
+Not needed
+- Email marketing (e.g., Mailchimp, SendGrid) and lists.
+Not needed
+- Analytics/telemetry (GA4, Tag Manager, Hotjar, Segment).
+Not needed
+- Authentication/SSO, CDP, payment gateways, scheduling tools.
+Not needed
+
+
+Legal & Compliance
+
+- Privacy policy, terms, cookie consent requirements (GDPR/CCPA/PECR).
+Not needed
+- Data residency or retention constraints.
+Not needed
+- Accessibility target (WCAG 2.1 AA recommended).
+Not needed
+- Industry-specific compliance (HIPAA, SOC2, PCI).
+Not needed
+
+SEO & Growth
+
+- Priority keywords/topics and audience search intent.
+Film, Branding, Production, PhotoShoot, music videos,
+- Competitor or aspirational sites for SEO/content style.
+https://greyemails.com/ for style and content style
+- Redirects from existing site, sitemap/robots, canonical strategy.
+Not needed
+- Structured data (schema.org), Open Graph/Twitter cards, link strategy.
+Not needed
+
+Technical & Hosting
+
+- Preferred stack/CMS (e.g., headless CMS, WordPress, static site).
+static HTML/CSS/JS
+- Hosting/CDN/DNS preferences (Vercel, Netlify, AWS, Cloudflare).
+Don't focus on it now.
+- Domain(s), subdomains, email setup, and SSL requirements.
+Don't focus on it now.
+- Performance targets (Core Web Vitals/Lighthouse scores) and caching.
+Don't focus on it now.
+
+Process, Timeline, Ownership
+Don't focus on it now.
+
+- Hard deadlines or launch windows; phased releases vs big-bang.
+- Stakeholders, decision makers, and approval workflow.
+- Post-launch maintenance ownership and SLA expectations.
+- Training/documentation needs for your team.
+
+Inspiration & Constraints
+
+- 3–5 example sites you like (what you like/dislike).
+https://harshadesigns.com/
+https://www.thefutur.com/
+https://kathaharu.com/portfolio/#originals
+https://nepaldocumentaryfilms.com/
+
+- Constraints (budget, content bandwidth, IT/security policies).
+Don't focus

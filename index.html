@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Underexpose Cinema — Film Production & Documentaries</title>
+    <meta name="description" content="Underexpose Cinema crafts high-impact adverts, music videos, photoshoots, and documentary films that tell powerful, authentic stories." />
+    <link rel="preload" href="logo.png" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Underexpose Cinema">
+          <img src="logo.png" alt="Underexpose Cinema" />
+        </a>
+        <nav class="nav">
+          <a href="#services">Services</a>
+          <a href="#work">Work</a>
+          <a href="#clients">Clients</a>
+          <a href="#about">About</a>
+          <a href="#team">Team</a>
+          <a href="#contact" class="nav-cta">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section id="hero" class="section hero">
+        <div class="video-bg" aria-hidden="true">
+          <video id="hero-video" autoplay muted loop playsinline poster="logo.png">
+            <source src="hero.mp4" type="video/mp4" />
+          </video>
+          <div class="video-overlay"></div>
+        </div>
+        <div class="container center">
+          <h1 class="headline">Powerful stories through film.</h1>
+          <p class="lede">We’re a creative production company crafting adverts, music videos, photoshoots, and documentary films that resonate.</p>
+          <div class="actions center">
+            <a class="btn primary" href="#work">See Work</a>
+            <a class="btn" href="#contact">Contact</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="container center">
+          <h2>Services</h2>
+          <div class="grid services center-grid">
+            <div class="card service-link" data-open="docs">
+              <h3>Documentaries</h3>
+              <p>Authentic, human stories — our core focus and edge.</p>
+            </div>
+            <div class="card service-link" data-open="adverts">
+              <h3>Adverts & Brand Films</h3>
+              <p>High-impact commercial spots and brand narratives.</p>
+            </div>
+            <div class="card service-link" data-open="music">
+              <h3>Music Videos</h3>
+              <p>Bold visuals with strong storytelling and identity.</p>
+            </div>
+            <div class="card service-link" data-open="photos">
+              <h3>Model Photoshoots</h3>
+              <p>Campaign photography and portfolio development.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="quote" class="section subtle">
+        <div class="container center">
+          <figure class="quote">
+            <blockquote>
+              “Cinema is a matter of what’s in the frame and what’s out.”
+            </blockquote>
+            <figcaption>— Martin Scorsese</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="work" class="section">
+        <div class="container center">
+          <h2>Selected Work</h2>
+          <div class="tabs" id="work-tabs">
+            <div class="tab-list" role="tablist" aria-label="Work categories">
+              <button role="tab" class="tab" aria-selected="false" data-target="tab-music">Music Videos</button>
+              <button role="tab" class="tab" aria-selected="false" data-target="tab-adverts">Adverts</button>
+              <button role="tab" class="tab is-active" aria-selected="true" data-target="tab-docs">Documentaries</button>
+            </div>
+            <div id="tab-music" class="tab-panel" role="tabpanel" hidden>
+              <div class="video-grid">
+                <a class="video-card featured" href="video.html?vid=Yr0Z7c6DrsI&t=Yaad+Haru">
+                  <div class="thumb" style="background-image:url('https://img.youtube.com/vi/Yr0Z7c6DrsI/hqdefault.jpg'); background-size:cover; background-position:center;"></div>
+                  <div class="overlay"><h3>Yaad Haru</h3><p>Produced by UE Cinema</p></div>
+                </a>
+                <a class="video-card" href="video.html?vid=6OwxfSysyMs&t=Timi+Bina">
+                  <div class="thumb" style="background-image:url('https://img.youtube.com/vi/6OwxfSysyMs/hqdefault.jpg'); background-size:cover; background-position:center;"></div>
+                  <div class="overlay"><h3>Timi Bina</h3><p>Produced by UE Cinema</p></div>
+                </a>
+                <a class="video-card" href="video.html?vid=m2Grt8KE77M&t=Blue+City+2.0">
+                  <div class="thumb" style="background-image:url('https://img.youtube.com/vi/m2Grt8KE77M/hqdefault.jpg'); background-size:cover; background-position:center;"></div>
+                  <div class="overlay"><h3>Blue City 2.0</h3><p>Produced by UE Cinema</p></div>
+                </a>
+              </div>
+            </div>
+            <div id="tab-adverts" class="tab-panel" role="tabpanel" hidden>
+              <div class="video-grid">
+                <a class="video-card featured" href="video.html?vid=Fe3He0f3ZUQ&t=Vardan">
+                  <div class="thumb" style="background-image:url('https://img.youtube.com/vi/Fe3He0f3ZUQ/hqdefault.jpg'); background-size:cover; background-position:center;"></div>
+                  <div class="overlay"><h3>Vardan</h3><p>Vardan Fertility Center</p></div>
+                </a>
+              </div>
+            </div>
+            <div id="tab-docs" class="tab-panel active" role="tabpanel">
+              <div class="video-grid">
+                <a class="video-card featured" href="video.html?vid=aoQ-mhQdpqs&t=Mother+Rebika">
+                  <div class="thumb" style="background-image:url('https://img.youtube.com/vi/aoQ-mhQdpqs/hqdefault.jpg'); background-size:cover; background-position:center;"></div>
+                  <div class="overlay"><h3>Mother Rebika</h3><p>Award Winning, Film festival selected documentary.</p></div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="clients" class="section clients-strip">
+        <div class="container">
+          <div class="client-logos">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='120'%3E%3Crect width='100%25' height='100%25' fill='%23e5e7eb'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='%239ca3af'%3ELogo%3C/text%3E%3C/svg%3E" alt="Client logo placeholder" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='120'%3E%3Crect width='100%25' height='100%25' fill='%23e5e7eb'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='%239ca3af'%3ELogo%3C/text%3E%3C/svg%3E" alt="Client logo placeholder" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='120'%3E%3Crect width='100%25' height='100%25' fill='%23e5e7eb'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='%239ca3af'%3ELogo%3C/text%3E%3C/svg%3E" alt="Client logo placeholder" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='120'%3E%3Crect width='100%25' height='100%25' fill='%23e5e7eb'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-size='20' fill='%239ca3af'%3ELogo%3C/text%3E%3C/svg%3E" alt="Client logo placeholder" />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="carousel" aria-hidden="true">
+          <div class="slide s1" style="background-image: linear-gradient(135deg,#d1d5db,#f3f4f6);"></div>
+          <div class="slide s2" style="background-image: linear-gradient(135deg,#e5e7eb,#d1d5db);"></div>
+          <div class="slide s3" style="background-image: linear-gradient(135deg,#d1d5db,#e5e7eb);"></div>
+          <div class="slide s4" style="background-image: linear-gradient(135deg,#e5e7eb,#f3f4f6);"></div>
+          <div class="slide s5" style="background-image: linear-gradient(135deg,#f3f4f6,#d1d5db);"></div>
+        </div>
+        <div class="container narrow center about-content">
+          <h2>About</h2>
+          <p>Underexpose Cinema delivers high-quality productions on schedule — respecting your time and deadlines without compromising creativity. We specialize in documentaries and craft work that leaves a lasting impact.</p>
+        </div>
+      </section>
+
+      <section id="team" class="section team">
+        <div class="container">
+          <h2>Our Team</h2>
+          <div class="team-grid">
+            <div class="team-card">
+              <a class="insta-link" href="https://instagram.com/underexposecinema" target="_blank" rel="noopener">
+                <img src="member.png" alt="Member 1" />
+              </a>
+              <div class="name">Member 1</div>
+              <div class="role">Designation</div>
+            </div>
+            <div class="team-card">
+              <a class="insta-link" href="https://instagram.com/underexposecinema" target="_blank" rel="noopener">
+                <img src="member.png" alt="Member 2" />
+              </a>
+              <div class="name">Member 2</div>
+              <div class="role">Designation</div>
+            </div>
+            <div class="team-card">
+              <a class="insta-link" href="https://instagram.com/underexposecinema" target="_blank" rel="noopener">
+                <img src="member.png" alt="Member 3" />
+              </a>
+              <div class="name">Member 3</div>
+              <div class="role">Designation</div>
+            </div>
+            <div class="team-card">
+              <a class="insta-link" href="https://instagram.com/underexposecinema" target="_blank" rel="noopener">
+                <img src="member.png" alt="Member 4" />
+              </a>
+              <div class="name">Member 4</div>
+              <div class="role">Designation</div>
+            </div>
+            <div class="team-card">
+              <a class="insta-link" href="https://instagram.com/underexposecinema" target="_blank" rel="noopener">
+                <img src="member.png" alt="Member 5" />
+              </a>
+              <div class="name">Member 5</div>
+              <div class="role">Designation</div>
+            </div>
+            <div class="team-card">
+              <a class="insta-link" href="https://instagram.com/underexposecinema" target="_blank" rel="noopener">
+                <img src="member.png" alt="Member 6" />
+              </a>
+              <div class="name">Member 6</div>
+              <div class="role">Designation</div>
+            </div>
+            <div class="team-card">
+              <a class="insta-link" href="https://instagram.com/underexposecinema" target="_blank" rel="noopener">
+                <img src="member.png" alt="Member 7" />
+              </a>
+              <div class="name">Member 7</div>
+              <div class="role">Designation</div>
+            </div>
+            <div class="team-card">
+              <a class="insta-link" href="https://instagram.com/underexposecinema" target="_blank" rel="noopener">
+                <img src="member.png" alt="Member 8" />
+              </a>
+              <div class="name">Member 8</div>
+              <div class="role">Designation</div>
+            </div>
+            <div class="team-card">
+              <a class="insta-link" href="https://instagram.com/underexposecinema" target="_blank" rel="noopener">
+                <img src="member.png" alt="Member 9" />
+              </a>
+              <div class="name">Member 9</div>
+              <div class="role">Designation</div>
+            </div>
+            <div class="team-card">
+              <a class="insta-link" href="https://instagram.com/underexposecinema" target="_blank" rel="noopener">
+                <img src="member.png" alt="Member 10" />
+              </a>
+              <div class="name">Member 10</div>
+              <div class="role">Designation</div>
+            </div>
+            <div class="team-card">
+              <a class="insta-link" href="https://instagram.com/underexposecinema" target="_blank" rel="noopener">
+                <img src="member.png" alt="Member 11" />
+              </a>
+              <div class="name">Member 11</div>
+              <div class="role">Designation</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container center">
+          <h2>Contact</h2>
+          <p class="muted">Have a project in mind? Let’s talk.</p>
+          <div class="contact-box">
+            <a class="btn primary" href="https://forms.gle/placeholder" target="_blank" rel="noopener">Open Contact Form</a>
+            <div class="contact-meta">
+              <div>Email: <a href="mailto:hello@underexposecinema.com">hello@underexposecinema.com</a></div>
+              <div>Phone: <a href="tel:+9779800000000">+977 9800000000</a></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>© <span id="year"></span> Underexpose Cinema</div>
+        <div class="footer-links">
+          <!-- Optional social links -->
+          <!-- <a href="#">Instagram</a> <a href="#">YouTube</a> <a href="#">Vimeo</a> -->
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
