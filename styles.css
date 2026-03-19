@@ -254,8 +254,11 @@ a { color: inherit; text-decoration: none; }
 /* BTS vertical videos */
 #tab-bts .video-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 #tab-bts .video-card .thumb { aspect-ratio: 9 / 16; }
+#tab-adverts .video-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#tab-adverts .video-card .thumb { aspect-ratio: 9 / 16; }
 @media (max-width: 900px) {
   #tab-bts .video-grid { grid-template-columns: 1fr; }
+  #tab-adverts .video-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 720px) {
