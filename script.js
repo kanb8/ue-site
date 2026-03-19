@@ -28,7 +28,7 @@
     music: 'tab-music',
     adverts: 'tab-adverts',
     docs: 'tab-docs',
-    bts: 'tab-bts'
+    bts: 'tab-ue-session'
   };
 
   // Tabs
